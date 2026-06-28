@@ -1,0 +1,17 @@
+{
+  "name": "clipget-backend",
+  "version": "1.0.0",
+  "description": "Backend API for ClipGet YouTube downloader website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "@distube/ytdl-core": "^4.14.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
